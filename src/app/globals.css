@@ -1,0 +1,81 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 14% 96%; /* #F0F0F5 */
+    --foreground: 224 71.4% 4.1%;
+    
+    --card: 0 0% 100%;
+    --card-foreground: 224 71.4% 4.1%;
+ 
+    --popover: 0 0% 100%;
+    --popover-foreground: 224 71.4% 4.1%;
+ 
+    --primary: 259 100% 88%; /* #D0BFFF */
+    --primary-foreground: 259 25% 25%;
+ 
+    --secondary: 220 13% 91%;
+    --secondary-foreground: 220 9% 45%;
+ 
+    --muted: 210 20% 94%;
+    --muted-foreground: 215 20.2% 65.1%;
+ 
+    --accent: 259 100% 94%; /* A lighter version of primary */
+    --accent-foreground: 259 25% 25%;
+ 
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 259 100% 88%;
+ 
+    --radius: 0.8rem;
+  }
+ 
+  .dark {
+    --background: 240 10% 3.9%; /* Near black */
+    --foreground: 210 40% 98%;
+
+    --card: 240 5.9% 10%; /* Dark gray for cards */
+    --card-foreground: 210 40% 98%;
+
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 259 100% 88%; /* Keeping the light purple for primary actions */
+    --primary-foreground: 240 5.9% 10%;
+
+    --secondary: 240 3.7% 15.9%; /* Muted dark gray */
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 240 3.7% 15.9%; /* Accent for hover states */
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 259 100% 88%;
+  }
+}
+ 
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+
+
+
